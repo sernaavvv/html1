@@ -1,0 +1,28 @@
+body {
+  background-color: powderblue;
+}
+
+h1 {
+  color: black;
+}
+
+p {
+  color: black;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  border-spacing: 20px 0; 
+}
+
+th a {
+  text-decoration: none;
+  color: black;
+}
